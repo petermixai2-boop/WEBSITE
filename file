@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ръчно изработени мебели от масив | Персонален дизайн</title>
+
+<meta name="description" content="Ръчно изработени мебели от масивно дърво. Персонален дизайн, естествени материали и дълготрайност над 20 години.">
+<meta name="keywords" content="ръчно изработени мебели, мебели от масив, мебели по поръчка">
+<meta name="author" content="Ръчно изработени мебели">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f2ed;
+    color: #333;
+}
+
+header {
+    background: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600') center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hero-btn {
+    display:inline-block;
+    margin-top:20px;
+    background:#c49b63;
+    padding:15px 30px;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+}
+
+.hero-btn:hover { background:#a87e4c; }
+
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.feature {
+    flex: 1 1 45%;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.cta {
+    background-color: #3e2c1c;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #c49b63;
+    color: white;
+    padding: 15px;
+    border: none;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover { background-color: #a87e4c; }
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    header h1 { font-size: 26px; }
+    .feature { flex: 1 1 100%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>
+Ръчно изработени мебели от естествено дърво<br>
+Създадени да издържат поколения
+</h1>
+<a href="#contact" class="hero-btn">Заяви консултация</a>
+</div>
+</header>
+
+<section class="section">
+<h2>Защо да изберете нас?</h2>
+<div class="features">
+<div class="feature">
+<h3>100% Ръчна изработка</h3>
+<p>Всяка мебел се създава внимателно с внимание към детайла.</p>
+</div>
+
+<div class="feature">
+<h3>Естествени материали</h3>
+<p>Използваме масивно дърво и натурални покрития.</p>
+</div>
+
+<div class="feature">
+<h3>Персонален дизайн</h3>
+<p>Създаваме мебели според вашето пространство и стил.</p>
+</div>
+
+<div class="feature">
+<h3>Дълготрайност 20+ години</h3>
+<p>Инвестиция, която остава във времето.</p>
+</div>
+</div>
+</section>
+
+<section class="cta" id="contact">
+<h2>Получете безплатен каталог и консултация</h2>
+
+<form action="https://formsubmit.co/your@email.com" method="POST">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://yourusername.github.io/thankyou.html">
+
+<input type="text" name="name" placeholder="Вашето име" required>
+<input type="tel" name="phone" placeholder="Телефон" required>
+
+<select name="type" required>
+<option value="">Какъв тип мебели търсите?</option>
+<option>Маса</option>
+<option>Столове</option>
+<option>Спалня</option>
+<option>Кухня</option>
+<option>Комплект за вила</option>
+</select>
+
+<textarea name="message" placeholder="Допълнителна информация"></textarea>
+
+<button type="submit">Изпрати запитване</button>
+</form>
+</section>
+
+<footer>
+© 2026 Ръчно изработени мебели | Всички права запазени
+</footer>
+
+</body>
+</html>
